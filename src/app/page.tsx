@@ -64,7 +64,7 @@ export default function HomePage() {
           priority
         />
         <figcaption className="home-caption">
-          Here&apos;s me at 3 years on my dad&apos;s laptop. If you need help understanding my passion
+          Here&apos;s me at 3 years old on my dad&apos;s laptop. If you need help understanding my passion
           for computers you can look at my smile.
         </figcaption>
       </figure>
