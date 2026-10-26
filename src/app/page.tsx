@@ -54,15 +54,20 @@ export default function HomePage() {
         and <LinkedInBadgePreview>LinkedIn</LinkedInBadgePreview>, or read my{' '}
         <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">resume</a>.
       </div>
-      <video
-        className="home-video"
-        src="/hillclimbascii.mp4"
-        autoPlay
-        loop
-        muted
-        playsInline
-        aria-hidden="true"
-      />
+      <figure className="home-figure">
+        <Image
+          className="home-photo"
+          src="/datedLaptopPic.jpg"
+          alt="Me as a kid, sitting at a laptop"
+          width={1600}
+          height={1066}
+          priority
+        />
+        <figcaption className="home-caption">
+          Here&apos;s me at 3 years on my dad&apos;s laptop. If you need help understanding my passion
+          for computers you can look at my smile.
+        </figcaption>
+      </figure>
     </div>
   )
 }

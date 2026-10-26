@@ -152,9 +152,20 @@ html.dark {
 }
 
 /* ── Home ── */
-.home-video {
+.home-figure { margin: 2rem 0 0; }
+
+.home-photo {
   width: 100%;
-  margin-top: 2rem;
+  height: auto;
+  display: block;
+}
+
+.home-caption {
+  font-size: 0.85rem;
+  color: var(--muted);
+  text-align: center;
+  margin-top: 0.5rem;
+  font-style: italic;
 }
 
 ul { padding-left: 1.25rem; list-style: disc; margin-bottom: 1rem; }
