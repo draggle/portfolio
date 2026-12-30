@@ -1,5 +1,5 @@
 export interface Experience {
-  id: 'tern' | 'apple' | 'uwaterloo'
+  id: 'pure' | 'tern' | 'apple' | 'uwaterloo'
   company: string
   role: string
   dateRange: string
@@ -18,6 +18,19 @@ export interface Experience {
 }
 
 export const experiences: Experience[] = [
+  {
+    id: 'pure',
+    company: 'Pure',
+    role: 'Growth Engineer Intern',
+    dateRange: 'Jan 2027 → Present',
+    isCurrent: true,
+    location: 'New York, New York, United States',
+    description: 'In progress.',
+    logoColor: '#000000',
+    logoUrl: '/logos/pure.png',
+    link: 'https://pureapp.com',
+    linkLabel: 'pureapp.com ↗',
+  },
   {
     id: 'tern',
     company: 'TERN',
@@ -74,7 +87,6 @@ export const experiences: Experience[] = [
       'Applied Mathematics with Scientific Computing and Scientific Machine Learning.',
     highlights: [
       'Coursework spanning DSA, linear algebra, discrete math, and computational theory',
-      'Seeking winter 2027 co-op opportunities in software engineering',
     ],
     tags: ['Applied Mathematics', 'Scientific Computing', 'Machine Learning', 'Co-op'],
     logoColor: '#f59e0b',

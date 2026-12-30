@@ -21,6 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 }
 
 const STATIC_PREVIEWS: Record<string, string> = {
+  pure:      '/previews/pure.png',
   tern:      '/previews/tern.png',
   uwaterloo: '/previews/uwaterloo-program.png',
 }

@@ -18,21 +18,33 @@ export default function HomePage() {
           Applied Mathematics with Scientific Computing and Scientific Machine Learning
         </LinkPreview>{' '}
         at the{' '}
-        <LinkPreview url="https://uwaterloo.ca" isStatic imageSrc="/previews/uwaterloo.png">
-          <GradientText
-            /* plain inline, not the component's inline-flex: keeps the phrase on the
-               paragraph baseline, lets it wrap, and lets the <a>'s own underline through. */
-            className="inline bg-[var(--bg)] dark:bg-[var(--bg)]"
-          >
-            University of Waterloo
-          </GradientText>
-        </LinkPreview>
-        <Image className="inline-logo" src="/logos/uwaterloo.svg" alt="" width={32} height={32} />
+        {/* nowrap: the logo never gets stranded on the line above its name */}
+        <span className="whitespace-nowrap">
+          <Image className="inline-logo" src="/logos/uwaterloo.svg" alt="" width={32} height={32} />
+          <LinkPreview url="https://uwaterloo.ca" isStatic imageSrc="/previews/uwaterloo.png">
+            <GradientText
+              /* plain inline, not the component's inline-flex: keeps the phrase on the
+                 paragraph baseline, lets it wrap, and lets the <a>'s own underline through. */
+              className="inline bg-[var(--bg)] dark:bg-[var(--bg)]"
+            >
+              University of Waterloo
+            </GradientText>
+          </LinkPreview>
+        </span>
+        . I am currently a Growth Engineer Intern at{' '}
+        <span className="whitespace-nowrap">
+          <Image className="inline-logo" src="/logos/pure.png" alt="" width={64} height={64} />
+          <LinkPreview url="https://pureapp.com" isStatic imageSrc="/previews/pure.png">
+            Pure
+          </LinkPreview>
+        </span>
         . Previously, I was the first engineering intern at{' '}
-        <LinkPreview url="https://tern.ai" isStatic imageSrc="/previews/tern.png">
-          TERN
-        </LinkPreview>
-        <Image className="inline-logo" src="/logos/tern.png" alt="" width={32} height={32} />
+        <span className="whitespace-nowrap">
+          <Image className="inline-logo" src="/logos/tern.png" alt="" width={32} height={32} />
+          <LinkPreview url="https://tern.ai" isStatic imageSrc="/previews/tern.png">
+            TERN
+          </LinkPreview>
+        </span>
         , where I worked on localization algorithms and engine optimization.
       </div>
       <div className="para">
