@@ -21,7 +21,7 @@ export const experiences: Experience[] = [
   {
     id: 'pure',
     company: 'Pure',
-    role: 'Growth Engineer Intern',
+    role: 'Growth Engineer',
     dateRange: 'Jan 2027 → Present',
     isCurrent: true,
     location: 'New York, New York, United States',

@@ -31,14 +31,14 @@ export default function HomePage() {
             </GradientText>
           </LinkPreview>
         </span>
-        . I am currently a Growth Engineer Intern at{' '}
+        . I am currently a Growth Engineer at{' '}
         <span className="whitespace-nowrap">
           <Image className="inline-logo" src="/logos/pure.png" alt="" width={64} height={64} />
           <LinkPreview url="https://pureapp.com" isStatic imageSrc="/previews/pure.png">
             Pure
           </LinkPreview>
         </span>
-        . Previously, I was the first engineering intern at{' '}
+        . Previously, I was the first Engineering Intern at{' '}
         <span className="whitespace-nowrap">
           <Image className="inline-logo" src="/logos/tern.png" alt="" width={32} height={32} />
           <LinkPreview url="https://tern.ai" isStatic imageSrc="/previews/tern.png">
@@ -46,12 +46,6 @@ export default function HomePage() {
           </LinkPreview>
         </span>
         , where I worked on localization algorithms and engine optimization.
-      </div>
-      <div className="para">
-        I&apos;m at an ambitious stage of my life. I believe that the most important thing about
-        building software is to build something that improves people&apos;s lives. In the next few
-        years, I want to have helped build something that makes a difference in the lives of millions 
-        of people. I find it extremely rewarding knowing someone is able to benefit from my work.
       </div>
       <div className="para">
         Outside of work I play piano, guitar, and flute, all self-taught &mdash; piano since I was
