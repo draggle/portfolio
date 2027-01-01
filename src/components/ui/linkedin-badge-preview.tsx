@@ -43,7 +43,7 @@ function LinkedInCard({ isDark }: { isDark: boolean }) {
               Ayan Bin Saif
             </div>
             <div style={{ fontSize: 12, color: sub, marginTop: 4, lineHeight: 1.45 }}>
-              Applied Math, Computing &amp; Machine Learning @ University of Waterloo | Prev. @ tern.ai
+              Pure, University of Waterloo
             </div>
             <div style={{ fontSize: 11, color: sub, marginTop: 3 }}>
               University of Waterloo
